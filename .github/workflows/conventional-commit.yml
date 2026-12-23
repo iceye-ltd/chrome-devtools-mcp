@@ -13,6 +13,9 @@ on:
       # https://docs.github.com/en/webhooks/webhook-events-and-payloads?actionType=edited#pull_request
       - edited
 
+permissions:
+  contents: read
+
 jobs:
   main:
     name: '[Required] Validate PR title'
